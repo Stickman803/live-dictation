@@ -1,0 +1,8 @@
+# The Nemotron streaming engine (default). sherpa-onnx ships its own onnxruntime DLL, so this
+# must not share a virtualenv with onnxruntime-directml -- see requirements-parakeet.txt.
+sherpa-onnx==1.13.8
+onnxruntime
+huggingface_hub
+numpy
+comtypes==1.4.16
+soundfile

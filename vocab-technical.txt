@@ -1,0 +1,3 @@
+# Optional ambiguous technical substitutions: --vocab-extra vocab-technical.txt
+# Default vocabulary leaves ordinary uses of these words unchanged.
+vulcan => Vulkan

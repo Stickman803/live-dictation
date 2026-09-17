@@ -1,0 +1,22 @@
+# Words the decoder has never met, one correction per line: what it heard => what you meant.
+# Whole words, case-insensitive, applied to each fragment as it is sent. Edit and save; the
+# next phrase uses it -- no restart.
+#
+# Keep every entry to something you would never mean the other way. A rule fires on whole words
+# only, so `cloud code` cannot corrupt "cloud coverage", but a rule like `mark => Marc` will
+# rewrite every ordinary "mark" you ever dictate.
+#
+# **Measure, do not guess.** A list of proper nouns scraped from your own notes is not a
+# correction list: most of them the model already gets right, and each needless rule is a chance
+# to corrupt something. Say the names out loud (or run them through a TTS voice), look at what
+# actually comes back wrong, and write rules only for those. Doing it that way turned 127
+# candidate names into 95 real rules in the project this came from -- and it is the difference
+# between a vocabulary that helps and one that quietly mangles your prose.
+#
+# Streaming makes this subtler than a find-and-replace: a fragment ending mid-rule is held back
+# briefly in case the rest arrives, which is why `--vocab` entries must be whole words and why
+# nothing is held for longer than --vocab-wait.
+
+cloud code => Claude Code
+nemo tron => Nemotron
+paira keet => Parakeet

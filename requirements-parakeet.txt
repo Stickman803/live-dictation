@@ -1,0 +1,10 @@
+# The optional --engine parakeet path: a non-streaming model driven with LocalAgreement
+# re-decoding. More accurate on hard audio, roughly nine times the CPU. Needs its OWN
+# virtualenv (onnxruntime-directml conflicts with the DLL sherpa-onnx ships), then point
+# DICTATION_PARAKEET_PYTHON at that interpreter.
+onnx-asr
+onnxruntime-directml
+huggingface_hub
+numpy
+comtypes==1.4.16
+soundfile
