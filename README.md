@@ -27,15 +27,21 @@ say them. This is that, for Windows.
 
 Windows 10/11, Python 3.10+, `ffmpeg` on PATH (`winget install Gyan.FFmpeg`).
 
-```
+Download and extract the [source ZIP](https://github.com/Stickman803/live-dictation/archive/refs/heads/master.zip), or clone the repository with Git. Open PowerShell in the folder containing `install.ps1` and run the installer.
+
+```powershell
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
 
 That creates the virtualenv, installs the streaming engine, downloads the model (about 1.2 GB,
 once) so the first hotkey press is instant, and registers a scheduled task so the daemon is always
-running. Add `-NoTask` to skip the task, or `-Uninstall` to remove it later.
+running. To skip the scheduled task, add `-NoTask` to the command above and start the daemon
+yourself with `.\.venv\Scripts\pythonw.exe live.py --run`.
 
-Then press **Win+Alt+H** in any text box and talk. Press it again to stop.
+Press **Win+Alt+H** in any text box and talk. Press it again to stop.
+
+To stop the daemon and remove the task, run the installer again with `-Uninstall`. This leaves
+the virtual environment and downloaded model in place.
 
 By hand instead:
 
